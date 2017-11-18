@@ -23,6 +23,7 @@
 * Fat (health + damage)
 * Boss (slow spawn rate)
 * Upgrades within unit's respective stats, increases investment
+* 8 directional movement & can't cross corners
 
 ## Defender
 
